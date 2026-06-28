@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "generatedAt": "demo",
+  "tests": [
+    {
+      "id": "demo-web-basics",
+      "title": "Demo: Web Basics",
+      "source": ["demo"],
+      "questions": [
+        {
+          "section": "HTML",
+          "text": "What does HTML describe?",
+          "options": ["Page structure", "Database indexes", "Server logs", "Image compression"],
+          "correctIndex": 0,
+          "explanation": "HTML describes the structure and meaning of page content.",
+          "wrongExplanations": [
+            "Correct: HTML describes page structure.",
+            "Database indexes are managed by a DBMS, not HTML.",
+            "Server logs are runtime files, not HTML.",
+            "Image compression is unrelated to HTML structure."
+          ],
+          "source": "demo"
+        },
+        {
+          "section": "CSS",
+          "text": "Which technology is usually responsible for visual styling?",
+          "options": ["SQL", "CSS", "HTTP", "JSON"],
+          "correctIndex": 1,
+          "explanation": "CSS controls layout, colors, spacing and other visual styling.",
+          "wrongExplanations": [
+            "SQL is used for database queries.",
+            "Correct: CSS controls visual styling.",
+            "HTTP is a network protocol.",
+            "JSON is a data format."
+          ],
+          "source": "demo"
+        },
+        {
+          "section": "JavaScript",
+          "text": "What is JavaScript commonly used for in a client application?",
+          "options": ["Interactive behavior", "Motherboard diagnostics", "Printer toner control", "Static image metadata only"],
+          "correctIndex": 0,
+          "explanation": "JavaScript adds interactive behavior and application logic.",
+          "wrongExplanations": [
+            "Correct: JavaScript adds interaction and logic.",
+            "Motherboard diagnostics are outside this app domain.",
+            "Printer toner control is unrelated here.",
+            "JavaScript is not limited to static metadata."
+          ],
+          "source": "demo"
+        }
+      ]
+    }
+  ]
+}
